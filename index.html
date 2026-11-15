@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#080B11" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="TalentSphere" />
+    <meta name="description" content="TalentSphere AI - SkillProof Recruitment Intelligence Platform for Mobile & Desktop" />
+    <title>TalentSphere AI - Mobile Application</title>
+    <link rel="manifest" href="/talentsphere-mobile/manifest.json" />
+    <link rel="shortcut icon" href="/talentsphere-mobile/favicon.ico" />
+    <link rel="apple-touch-icon" href="/talentsphere-mobile/favicon.ico" />
+
+    <!-- Client-side PDF & Word document text extraction libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script>
+      if (window.pdfjsLib) {
+        window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+      }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+
+    <style id="expo-reset">
+      * {
+        box-sizing: border-box;
+      }
+      html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        background-color: #05070B;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        -webkit-tap-highlight-color: transparent;
+        overflow: hidden;
+      }
+
+      /* Desktop Shell */
+      #app-shell-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100vw;
+        height: 100vh;
+        background: radial-gradient(circle at 50% 20%, #1E1B4B 0%, #080B11 60%, #030508 100%);
+        overflow: hidden;
+      }
+
+      #root {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 100%;
+        max-width: 440px;
+        background-color: #080B11;
+        position: relative;
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(139, 92, 246, 0.2);
+        border-radius: 36px;
+        overflow: hidden;
+      }
+
+      @media (max-width: 500px) {
+        #app-shell-container {
+          background: #080B11;
+        }
+        #root {
+          max-width: 100%;
+          height: 100%;
+          border-radius: 0;
+          box-shadow: none;
+        }
+      }
+
+      /* Download Portal Overlay */
+      #download-portal-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(3, 5, 8, 0.96);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        z-index: 99999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        color: #F8FAFC;
+        text-align: center;
+        transition: opacity 0.3s ease;
+      }
+
+      .portal-card {
+        background: #0F172A;
+        border: 1px solid rgba(139, 92, 246, 0.25);
+        border-radius: 28px;
+        padding: 32px 24px;
+        max-width: 380px;
+        width: 100%;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 35px rgba(139, 92, 246, 0.25);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .portal-icon {
+        width: 76px;
+        height: 76px;
+        background: linear-gradient(135deg, #7C3AED, #8B5CF6);
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+        box-shadow: 0 10px 25px rgba(124, 58, 237, 0.5);
+      }
+
+      .portal-icon svg {
+        width: 40px;
+        height: 40px;
+        fill: #FFFFFF;
+      }
+
+      .portal-title {
+        font-size: 22px;
+        font-weight: 800;
+        margin: 0 0 8px 0;
+        background: linear-gradient(135deg, #FFFFFF, #C4B5FD);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .portal-subtitle {
+        font-size: 13px;
+        color: #94A3B8;
+        line-height: 1.5;
+        margin: 0 0 24px 0;
+      }
+
+      .download-btn {
+        width: 100%;
+        background: linear-gradient(135deg, #7C3AED, #6366F1);
+        color: #FFFFFF;
+        font-weight: 700;
+        font-size: 15px;
+        padding: 16px 20px;
+        border-radius: 14px;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        box-shadow: 0 10px 20px rgba(124, 58, 237, 0.35);
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+      }
+
+      .download-btn:active {
+        transform: scale(0.98);
+        box-shadow: 0 5px 10px rgba(124, 58, 237, 0.3);
+      }
+
+      .direct-open-btn {
+        margin-top: 16px;
+        background: transparent;
+        border: none;
+        color: #C4B5FD;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+
+      .direct-open-btn:hover {
+        color: #FFFFFF;
+      }
+
+      .feature-pills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: center;
+        margin-top: 24px;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .pill {
+        background: rgba(139, 92, 246, 0.12);
+        border: 1px solid rgba(139, 92, 246, 0.25);
+        padding: 4px 10px;
+        border-radius: 20px;
+        font-size: 11px;
+        color: #C4B5FD;
+      }
+
+      /* iOS Guide Modal */
+      #ios-guide-modal {
+        display: none;
+        margin-top: 16px;
+        background: rgba(15, 23, 42, 0.8);
+        border: 1px solid #334155;
+        border-radius: 14px;
+        padding: 14px;
+        text-align: left;
+        font-size: 12px;
+        color: #CBD5E1;
+        line-height: 1.6;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- App Download & Install Portal for First-Time Visitors -->
+    <div id="download-portal-overlay">
+      <div class="portal-card">
+        <div class="portal-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
+
+        <h1 class="portal-title">TalentSphere AI</h1>
+        <p class="portal-subtitle">
+          Recruitment Intelligence Platform.<br />
+          Experience native performance with live document ingestion, dynamic skill calibration, and bias-free ranking.
+        </p>
+
+        <button id="main-download-btn" class="download-btn" onclick="triggerInstallApp()">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span id="btn-text">Download Application</span>
+        </button>
+
+        <div id="ios-guide-modal">
+          <strong>Install on iOS Safari:</strong><br />
+          1. Tap the <strong>Share</strong> button <svg style="display:inline;vertical-align:middle;width:14px;height:14px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path><polyline points="16 6 12 2 8 6"></polyline><line x1="12" y1="2" x2="12" y2="15"></line></svg> at the bottom.<br />
+          2. Scroll down and tap <strong>"Add to Home Screen"</strong>.<br />
+          3. Tap <strong>"Add"</strong>. The app icon will appear on your phone!
+          <div style="text-align:center;margin-top:10px;">
+            <button onclick="closeIosGuide()" style="background:#7C3AED;color:#fff;border:none;padding:6px 14px;border-radius:8px;font-size:11px;font-weight:700;">Continue to Web Preview</button>
+          </div>
+        </div>
+
+        <button class="direct-open-btn" onclick="launchAppDirectly()">
+          Continue in Browser Preview →
+        </button>
+
+        <div class="feature-pills">
+          <span class="pill">⚡ 120+ Tech Stacks</span>
+          <span class="pill">🔒 Client-Side NLP</span>
+          <span class="pill">🎯 Zero Hardcoded Biases</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Application Shell Container -->
+    <div id="app-shell-container">
+      <div id="root"></div>
+    </div>
+
+    <!-- PWA Service Worker & Install Logic -->
+    <script>
+      let deferredPrompt = null;
+      const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+      const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+
+      if (isStandalone) {
+        document.getElementById('download-portal-overlay').style.display = 'none';
+      }
+
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredPrompt = e;
+        const btnText = document.getElementById('btn-text');
+        if (btnText) btnText.textContent = 'Install App on Phone';
+      });
+
+      function triggerInstallApp() {
+        if (deferredPrompt) {
+          deferredPrompt.prompt();
+          deferredPrompt.userChoice.then((choiceResult) => {
+            if (choiceResult.outcome === 'accepted') {
+              launchAppDirectly();
+            }
+            deferredPrompt = null;
+          });
+        } else if (isIOS) {
+          const guide = document.getElementById('ios-guide-modal');
+          if (guide) guide.style.display = 'block';
+        } else {
+          launchAppDirectly();
+        }
+      }
+
+      window.triggerInstallApp = triggerInstallApp;
+
+      function closeIosGuide() {
+        const guide = document.getElementById('ios-guide-modal');
+        if (guide) guide.style.display = 'none';
+        launchAppDirectly();
+      }
+
+      function launchAppDirectly() {
+        const portal = document.getElementById('download-portal-overlay');
+        if (portal) {
+          portal.style.opacity = '0';
+          portal.style.pointerEvents = 'none';
+          setTimeout(() => {
+            portal.style.display = 'none';
+          }, 300);
+        }
+      }
+    </script>
+
+    <!-- Main React Native Web Bundle -->
+    <script src="/talentsphere-mobile/_expo/static/js/web/AppEntry-f01926153a76729afdb33219830372c7.js" defer></script>
+  </body>
+</html>
