@@ -62,7 +62,7 @@ export const DashboardScreen: React.FC<DashboardScreenProps> = ({
             <Text style={styles.heroBadgeText}>EVIDENCE-BASED RECRUITMENT</Text>
           </View>
           <TouchableOpacity style={styles.tourPill} onPress={onOpenDemoTour} activeOpacity={0.8}>
-            <Ionicons name="flash" size={11} color="#38BDF8" />
+            <Ionicons name="flash" size={11} color="#A78BFA" />
             <Text style={styles.tourPillText}>Take Demo Tour</Text>
           </TouchableOpacity>
         </View>
@@ -109,7 +109,7 @@ export const DashboardScreen: React.FC<DashboardScreenProps> = ({
 
           {onOpenWorkspace && (
             <TouchableOpacity style={styles.wsBtnManage} onPress={onOpenWorkspace} activeOpacity={0.8}>
-              <Ionicons name="options-outline" size={13} color="#06B6D4" />
+              <Ionicons name="options-outline" size={13} color="#8B5CF6" />
             </TouchableOpacity>
           )}
         </View>
@@ -126,7 +126,7 @@ export const DashboardScreen: React.FC<DashboardScreenProps> = ({
 
         {onOpenAddJD && (
           <TouchableOpacity style={styles.quickActionBtnSecondary} onPress={onOpenAddJD} activeOpacity={0.8}>
-            <Ionicons name="document-attach" size={15} color="#38BDF8" />
+            <Ionicons name="document-attach" size={15} color="#A78BFA" />
             <Text style={styles.quickActionTextSecondary}>+ Upload JD Spec</Text>
           </TouchableOpacity>
         )}
@@ -140,7 +140,7 @@ export const DashboardScreen: React.FC<DashboardScreenProps> = ({
             value={candidates.length}
             subtext="Multi-source verified"
             iconName="people"
-            color="#06B6D4"
+            color="#8B5CF6"
           />
           <MetricCard
             label="Average Match"
@@ -223,7 +223,7 @@ export const DashboardScreen: React.FC<DashboardScreenProps> = ({
         <View style={styles.calibratedCard}>
           <View style={styles.calibratedHeader}>
             <View style={styles.calibratedTitleRow}>
-              <Ionicons name="options" size={16} color="#06B6D4" />
+              <Ionicons name="options" size={16} color="#8B5CF6" />
               <Text style={styles.calibratedTitle}>Role Requirements Calibrated</Text>
             </View>
             <Text style={styles.calibratedCount}>{currentRole.requirements.length} Criteria</Text>
@@ -280,7 +280,7 @@ export const DashboardScreen: React.FC<DashboardScreenProps> = ({
         /* Executive Clean Slate Empty State */
         <View style={styles.cleanSlateCard}>
           <View style={styles.cleanSlateIconWrap}>
-            <Ionicons name="document-text-outline" size={32} color="#06B6D4" />
+            <Ionicons name="document-text-outline" size={32} color="#8B5CF6" />
           </View>
           <Text style={styles.cleanSlateTitle}>Clean Slate: Production Workspace</Text>
           <Text style={styles.cleanSlateDesc}>
@@ -301,12 +301,12 @@ export const DashboardScreen: React.FC<DashboardScreenProps> = ({
 
             {onOpenAddJD && (
               <TouchableOpacity
-                style={[styles.cleanSlateSecondaryBtn, { borderColor: '#38BDF8' }]}
+                style={[styles.cleanSlateSecondaryBtn, { borderColor: '#A78BFA' }]}
                 onPress={onOpenAddJD}
                 activeOpacity={0.8}
               >
-                <Ionicons name="document-attach" size={13} color="#38BDF8" />
-                <Text style={[styles.cleanSlateSecondaryBtnText, { color: '#38BDF8' }]}>+ Upload Job Description (JD)</Text>
+                <Ionicons name="document-attach" size={13} color="#A78BFA" />
+                <Text style={[styles.cleanSlateSecondaryBtnText, { color: '#A78BFA' }]}>+ Upload Job Description (JD)</Text>
               </TouchableOpacity>
             )}
 
@@ -364,16 +364,16 @@ const styles = StyleSheet.create({
   tourPill: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#082f49',
+    backgroundColor: '#2E1065',
     paddingHorizontal: 8,
     paddingVertical: 4,
     borderRadius: 12,
     gap: 4,
     borderWidth: 1,
-    borderColor: '#0284C7',
+    borderColor: '#7C3AED',
   },
   tourPillText: {
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontSize: 10,
     fontWeight: '700',
   },
@@ -478,7 +478,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     gap: 6,
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     paddingVertical: 10,
     borderRadius: 10,
   },
@@ -500,7 +500,7 @@ const styles = StyleSheet.create({
     borderRadius: 10,
   },
   quickActionTextSecondary: {
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontWeight: '700',
     fontSize: 12,
   },
@@ -631,7 +631,7 @@ const styles = StyleSheet.create({
   },
   calibratedCount: {
     fontSize: 11,
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontWeight: '700',
   },
   reqChipsRow: {
@@ -645,9 +645,9 @@ const styles = StyleSheet.create({
     borderRadius: 6,
   },
   reqChipRequired: {
-    backgroundColor: '#082f49',
+    backgroundColor: '#2E1065',
     borderWidth: 1,
-    borderColor: '#0284C7',
+    borderColor: '#7C3AED',
   },
   reqChipPref: {
     backgroundColor: '#1E293B',
@@ -659,7 +659,7 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
   reqChipTextRequired: {
-    color: '#38BDF8',
+    color: '#A78BFA',
   },
   reqChipTextPref: {
     color: '#94A3B8',
@@ -678,7 +678,7 @@ const styles = StyleSheet.create({
   seeAllText: {
     fontSize: 12,
     fontWeight: '700',
-    color: '#06B6D4',
+    color: '#8B5CF6',
   },
   candidateList: {
     marginBottom: 20,
@@ -696,9 +696,9 @@ const styles = StyleSheet.create({
     width: 60,
     height: 60,
     borderRadius: 30,
-    backgroundColor: 'rgba(6, 182, 212, 0.1)',
+    backgroundColor: 'rgba(139, 92, 246, 0.1)',
     borderWidth: 1,
-    borderColor: 'rgba(6, 182, 212, 0.3)',
+    borderColor: 'rgba(139, 92, 246, 0.3)',
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: 16,
@@ -723,7 +723,7 @@ const styles = StyleSheet.create({
     gap: 10,
   },
   cleanSlatePrimaryBtn: {
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',

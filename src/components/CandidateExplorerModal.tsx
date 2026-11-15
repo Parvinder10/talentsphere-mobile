@@ -135,7 +135,7 @@ export const CandidateExplorerModal: React.FC<CandidateExplorerModalProps> = ({
 
         {loading || !candidate ? (
           <View style={styles.loadingContainer}>
-            <ActivityIndicator size="large" color="#06B6D4" />
+            <ActivityIndicator size="large" color="#8B5CF6" />
             <Text style={styles.loadingText}>Synthesizing Multi-Source Evidence & Passport...</Text>
           </View>
         ) : (
@@ -147,7 +147,7 @@ export const CandidateExplorerModal: React.FC<CandidateExplorerModalProps> = ({
                 <View style={styles.passportBanner}>
                   <View style={styles.passportBannerRow}>
                     <View style={styles.passportBadge}>
-                      <Ionicons name="shield-checkmark" size={14} color="#06B6D4" />
+                      <Ionicons name="shield-checkmark" size={14} color="#8B5CF6" />
                       <Text style={styles.passportBadgeText}>INTERNAL INTELLIGENCE PASSPORT</Text>
                     </View>
                     <Text style={styles.versionText}>{passport?.current_version || 'V4'}</Text>
@@ -213,7 +213,7 @@ export const CandidateExplorerModal: React.FC<CandidateExplorerModalProps> = ({
             {activeTab === 'skills' && (
               <View style={styles.tabContent}>
                 <View style={styles.infoBanner}>
-                  <Ionicons name="finger-print" size={16} color="#06B6D4" />
+                  <Ionicons name="finger-print" size={16} color="#8B5CF6" />
                   <Text style={styles.infoBannerText}>
                     NLP-extracted multi-source evidence from commercial codebases, open-source repositories, and verified production tenures.
                   </Text>
@@ -314,7 +314,7 @@ export const CandidateExplorerModal: React.FC<CandidateExplorerModalProps> = ({
                     <View key={idx} style={styles.benchRow}>
                       <Text style={styles.benchSkill}>{item.skill}</Text>
                       <View style={styles.benchBarContainer}>
-                        <View style={[styles.benchBarFill, { width: `${item.candidate_score}%`, backgroundColor: item.candidate_score >= item.pool_average ? '#06B6D4' : '#F59E0B' }]} />
+                        <View style={[styles.benchBarFill, { width: `${item.candidate_score}%`, backgroundColor: item.candidate_score >= item.pool_average ? '#8B5CF6' : '#F59E0B' }]} />
                       </View>
                       <Text style={styles.benchDiffText}>
                         {item.difference > 0 ? `+${item.difference}` : item.difference}%
@@ -342,7 +342,7 @@ export const CandidateExplorerModal: React.FC<CandidateExplorerModalProps> = ({
             {activeTab === 'team' && teamData && (
               <View style={styles.tabContent}>
                 <View style={styles.metricsRow}>
-                  <View style={[styles.metricBox, { borderColor: '#06B6D460' }]}>
+                  <View style={[styles.metricBox, { borderColor: '#8B5CF660' }]}>
                     <Text style={styles.metricVal}>{teamData.role_match_score}%</Text>
                     <Text style={styles.metricLbl}>Role Match</Text>
                   </View>
@@ -377,7 +377,7 @@ export const CandidateExplorerModal: React.FC<CandidateExplorerModalProps> = ({
                 </View>
 
                 <View style={styles.analysisBox}>
-                  <Ionicons name="analytics" size={18} color="#06B6D4" />
+                  <Ionicons name="analytics" size={18} color="#8B5CF6" />
                   <Text style={styles.analysisText}>{teamData.analysis_text}</Text>
                 </View>
               </View>
@@ -494,7 +494,7 @@ const styles = StyleSheet.create({
     borderBottomColor: 'transparent',
   },
   tabItemActive: {
-    borderBottomColor: '#06B6D4',
+    borderBottomColor: '#8B5CF6',
   },
   tabText: {
     fontSize: 11,
@@ -502,7 +502,7 @@ const styles = StyleSheet.create({
     color: '#64748B',
   },
   tabTextActive: {
-    color: '#38BDF8',
+    color: '#A78BFA',
   },
   loadingContainer: {
     flex: 1,
@@ -524,9 +524,9 @@ const styles = StyleSheet.create({
     gap: 14,
   },
   passportBanner: {
-    backgroundColor: '#082f4930',
+    backgroundColor: '#2E106530',
     borderWidth: 1,
-    borderColor: '#0284c750',
+    borderColor: '#7C3AED50',
     borderRadius: 12,
     padding: 14,
     gap: 6,
@@ -544,11 +544,11 @@ const styles = StyleSheet.create({
   passportBadgeText: {
     fontSize: 10,
     fontWeight: '800',
-    color: '#38BDF8',
+    color: '#A78BFA',
     letterSpacing: 0.5,
   },
   versionText: {
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontSize: 12,
     fontWeight: '800',
   },
@@ -603,7 +603,7 @@ const styles = StyleSheet.create({
     width: 8,
     height: 8,
     borderRadius: 4,
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     marginTop: 4,
   },
   timelineContent: {
@@ -616,7 +616,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   timelineVersion: {
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontWeight: '800',
     fontSize: 11,
   },
@@ -667,9 +667,9 @@ const styles = StyleSheet.create({
   },
   infoBanner: {
     flexDirection: 'row',
-    backgroundColor: '#082f4930',
+    backgroundColor: '#2E106530',
     borderWidth: 1,
-    borderColor: '#0284c740',
+    borderColor: '#7C3AED40',
     borderRadius: 10,
     padding: 10,
     gap: 8,
@@ -718,8 +718,8 @@ const styles = StyleSheet.create({
   },
   pillHigh: { backgroundColor: '#064e3b' },
   textHigh: { color: '#34D399' },
-  pillMed: { backgroundColor: '#082f49' },
-  textMed: { color: '#38BDF8' },
+  pillMed: { backgroundColor: '#2E1065' },
+  textMed: { color: '#A78BFA' },
   pillLow: { backgroundColor: '#4c0519' },
   textLow: { color: '#FB7185' },
   quoteBox: {
@@ -727,7 +727,7 @@ const styles = StyleSheet.create({
     padding: 8,
     borderRadius: 6,
     borderLeftWidth: 3,
-    borderLeftColor: '#06B6D4',
+    borderLeftColor: '#8B5CF6',
   },
   quoteText: {
     color: '#CBD5E1',
@@ -872,7 +872,7 @@ const styles = StyleSheet.create({
   },
   launchSimBtn: {
     flexDirection: 'row',
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     borderRadius: 10,
     padding: 12,
     justifyContent: 'center',
@@ -905,9 +905,9 @@ const styles = StyleSheet.create({
   },
   analysisBox: {
     flexDirection: 'row',
-    backgroundColor: '#082f4920',
+    backgroundColor: '#2E106520',
     borderWidth: 1,
-    borderColor: '#0284c740',
+    borderColor: '#7C3AED40',
     borderRadius: 12,
     padding: 12,
     gap: 10,

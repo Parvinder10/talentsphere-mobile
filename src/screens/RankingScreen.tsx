@@ -78,7 +78,7 @@ export const RankingScreen: React.FC<RankingScreenProps> = ({
       <View style={styles.cleanSlateContainer}>
         <View style={styles.cleanSlateCard}>
           <View style={styles.cleanSlateIconWrap}>
-            <Ionicons name="trophy-outline" size={34} color="#06B6D4" />
+            <Ionicons name="trophy-outline" size={34} color="#8B5CF6" />
           </View>
           <Text style={styles.cleanSlateTitle}>No Candidates in Active Requisition</Text>
           <Text style={styles.cleanSlateDesc}>
@@ -203,7 +203,7 @@ export const RankingScreen: React.FC<RankingScreenProps> = ({
             <Text style={styles.sortBtnText}>
               {sortBy === 'match' ? 'Match %' : sortBy === 'evidence' ? 'Evidence' : 'Experience'}
             </Text>
-            <Ionicons name="swap-vertical" size={12} color="#06B6D4" />
+            <Ionicons name="swap-vertical" size={12} color="#8B5CF6" />
           </TouchableOpacity>
         </View>
       </View>
@@ -272,8 +272,8 @@ const styles = StyleSheet.create({
     marginRight: 8,
   },
   filterChipActive: {
-    backgroundColor: '#082f49',
-    borderColor: '#06B6D4',
+    backgroundColor: '#2E1065',
+    borderColor: '#8B5CF6',
   },
   filterChipActiveAlert: {
     backgroundColor: '#3b0764',
@@ -285,7 +285,7 @@ const styles = StyleSheet.create({
     color: '#94A3B8',
   },
   filterTextActive: {
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontWeight: '700',
   },
   filterTextActiveAlert: {
@@ -326,7 +326,7 @@ const styles = StyleSheet.create({
   },
   sortBtnText: {
     fontSize: 11,
-    color: '#06B6D4',
+    color: '#8B5CF6',
     fontWeight: '700',
   },
   listContainer: {
@@ -370,9 +370,9 @@ const styles = StyleSheet.create({
     width: 64,
     height: 64,
     borderRadius: 32,
-    backgroundColor: 'rgba(6, 182, 212, 0.1)',
+    backgroundColor: 'rgba(139, 92, 246, 0.1)',
     borderWidth: 1,
-    borderColor: 'rgba(6, 182, 212, 0.3)',
+    borderColor: 'rgba(139, 92, 246, 0.3)',
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: 16,
@@ -396,7 +396,7 @@ const styles = StyleSheet.create({
     gap: 10,
   },
   cleanSlatePrimaryBtn: {
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',

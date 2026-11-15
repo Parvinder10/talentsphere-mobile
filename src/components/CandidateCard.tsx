@@ -20,7 +20,7 @@ export const CandidateCard: React.FC<CandidateCardProps> = ({
 
   const getScoreColor = (score: number) => {
     if (score >= 85) return '#10B981'; // Emerald
-    if (score >= 70) return '#06B6D4'; // Cyan
+    if (score >= 70) return '#8B5CF6'; // Cyan
     if (score >= 50) return '#F59E0B'; // Amber
     return '#F43F5E'; // Rose
   };
@@ -112,7 +112,7 @@ export const CandidateCard: React.FC<CandidateCardProps> = ({
             <View
               style={[
                 styles.progressBarFill,
-                { width: `${Math.min(100, candidate.required_coverage)}%`, backgroundColor: '#06B6D4' },
+                { width: `${Math.min(100, candidate.required_coverage)}%`, backgroundColor: '#8B5CF6' },
               ]}
             />
           </View>
@@ -162,7 +162,7 @@ export const CandidateCard: React.FC<CandidateCardProps> = ({
           onPress={() => onSelectCandidate(candidate.id)}
           activeOpacity={0.8}
         >
-          <Ionicons name="document-text-outline" size={14} color="#06B6D4" />
+          <Ionicons name="document-text-outline" size={14} color="#8B5CF6" />
           <Text style={styles.detailsBtnText}>Passport Deep Dive</Text>
         </TouchableOpacity>
 
@@ -404,15 +404,15 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: '#082f4940',
+    backgroundColor: '#2E106540',
     borderWidth: 1,
-    borderColor: '#06B6D450',
+    borderColor: '#8B5CF650',
     borderRadius: 8,
     paddingVertical: 7,
     gap: 6,
   },
   detailsBtnText: {
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontSize: 11,
     fontWeight: '700',
   },

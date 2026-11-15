@@ -111,7 +111,7 @@ export const WhatIfSimulatorScreen: React.FC<WhatIfSimulatorScreenProps> = ({
       <View style={styles.banner}>
         <View style={styles.badgeRow}>
           <View style={styles.bannerBadge}>
-            <Ionicons name="flask" size={12} color="#06B6D4" />
+            <Ionicons name="flask" size={12} color="#8B5CF6" />
             <Text style={styles.bannerBadgeText}>WHAT-IF SIMULATION LABORATORY</Text>
           </View>
         </View>
@@ -160,7 +160,7 @@ export const WhatIfSimulatorScreen: React.FC<WhatIfSimulatorScreenProps> = ({
         <View style={styles.modeContent}>
           {candidates.length === 0 ? (
             <View style={[styles.resultCard, { alignItems: 'center', padding: 24 }]}>
-              <Ionicons name="flask-outline" size={36} color="#06B6D4" style={{ marginBottom: 12 }} />
+              <Ionicons name="flask-outline" size={36} color="#8B5CF6" style={{ marginBottom: 12 }} />
               <Text style={{ fontSize: 16, fontWeight: '800', color: '#F8FAFC', marginBottom: 6 }}>
                 No Candidates Available to Simulate
               </Text>
@@ -171,7 +171,7 @@ export const WhatIfSimulatorScreen: React.FC<WhatIfSimulatorScreenProps> = ({
               <View style={{ width: '100%', gap: 10 }}>
                 {onOpenAddCandidate && (
                   <TouchableOpacity
-                    style={{ backgroundColor: '#06B6D4', paddingVertical: 12, borderRadius: 12, alignItems: 'center' }}
+                    style={{ backgroundColor: '#8B5CF6', paddingVertical: 12, borderRadius: 12, alignItems: 'center' }}
                     onPress={onOpenAddCandidate}
                     activeOpacity={0.8}
                   >
@@ -232,7 +232,7 @@ export const WhatIfSimulatorScreen: React.FC<WhatIfSimulatorScreenProps> = ({
                   style={styles.viewPassBtn}
                 >
                   <Text style={styles.viewPassText}>Passport</Text>
-                  <Ionicons name="arrow-forward" size={11} color="#06B6D4" />
+                  <Ionicons name="arrow-forward" size={11} color="#8B5CF6" />
                 </TouchableOpacity>
               </View>
 
@@ -246,7 +246,7 @@ export const WhatIfSimulatorScreen: React.FC<WhatIfSimulatorScreenProps> = ({
 
                 {/* Arrow */}
                 <View style={styles.arrowBox}>
-                  <Ionicons name="arrow-forward" size={20} color="#06B6D4" />
+                  <Ionicons name="arrow-forward" size={20} color="#8B5CF6" />
                   {rankDelta > 0 && (
                     <View style={styles.deltaPill}>
                       <Text style={styles.deltaPillText}>+{rankDelta} Spots!</Text>
@@ -256,9 +256,9 @@ export const WhatIfSimulatorScreen: React.FC<WhatIfSimulatorScreenProps> = ({
 
                 {/* Simulated */}
                 <View style={[styles.compBox, styles.compBoxActive]}>
-                  <Text style={[styles.compVal, { color: '#38BDF8' }]}>#{simResult.newRank}</Text>
-                  <Text style={[styles.compSub, { color: '#38BDF8' }]}>{simResult.newOverallMatch}%</Text>
-                  <Text style={[styles.compLabel, { color: '#38BDF8' }]}>SIMULATED RANK</Text>
+                  <Text style={[styles.compVal, { color: '#A78BFA' }]}>#{simResult.newRank}</Text>
+                  <Text style={[styles.compSub, { color: '#A78BFA' }]}>{simResult.newOverallMatch}%</Text>
+                  <Text style={[styles.compLabel, { color: '#A78BFA' }]}>SIMULATED RANK</Text>
                 </View>
               </View>
             </View>
@@ -308,7 +308,7 @@ export const WhatIfSimulatorScreen: React.FC<WhatIfSimulatorScreenProps> = ({
                 </TouchableOpacity>
 
                 <View style={styles.sliderTrack}>
-                  <View style={[styles.sliderFill, { width: `${skill1Score}%`, backgroundColor: '#06B6D4' }]} />
+                  <View style={[styles.sliderFill, { width: `${skill1Score}%`, backgroundColor: '#8B5CF6' }]} />
                 </View>
 
                 <TouchableOpacity
@@ -362,7 +362,7 @@ export const WhatIfSimulatorScreen: React.FC<WhatIfSimulatorScreenProps> = ({
       {activeMode === 'recruiter_weights' && (
         <View style={styles.modeContent}>
           <View style={styles.weightsInfoCard}>
-            <Ionicons name="information-circle" size={16} color="#06B6D4" />
+            <Ionicons name="information-circle" size={16} color="#8B5CF6" />
             <Text style={styles.weightsInfoText}>
               Adjust global weight distribution across all scoring dimensions. Real-time ranking delta will update immediately.
             </Text>
@@ -383,7 +383,7 @@ export const WhatIfSimulatorScreen: React.FC<WhatIfSimulatorScreenProps> = ({
                   <Ionicons name="remove" size={16} color="#F8FAFC" />
                 </TouchableOpacity>
                 <View style={styles.sliderTrack}>
-                  <View style={[styles.sliderFill, { width: `${weights.required_skills * 100}%`, backgroundColor: '#06B6D4' }]} />
+                  <View style={[styles.sliderFill, { width: `${weights.required_skills * 100}%`, backgroundColor: '#8B5CF6' }]} />
                 </View>
                 <TouchableOpacity
                   style={styles.stepBtn}
@@ -482,16 +482,16 @@ const styles = StyleSheet.create({
   bannerBadge: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#082f49',
+    backgroundColor: '#2E1065',
     borderWidth: 1,
-    borderColor: '#0284c7',
+    borderColor: '#7C3AED',
     paddingHorizontal: 8,
     paddingVertical: 3,
     borderRadius: 6,
     gap: 4,
   },
   bannerBadgeText: {
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontSize: 9,
     fontWeight: '800',
     letterSpacing: 0.5,
@@ -527,7 +527,7 @@ const styles = StyleSheet.create({
     gap: 6,
   },
   modeTabActive: {
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
   },
   modeTabText: {
     fontSize: 11,
@@ -562,8 +562,8 @@ const styles = StyleSheet.create({
     gap: 6,
   },
   candPillActive: {
-    borderColor: '#06B6D4',
-    backgroundColor: '#082f4940',
+    borderColor: '#8B5CF6',
+    backgroundColor: '#2E106540',
   },
   candPillAlert: {
     borderColor: '#A855F750',
@@ -582,13 +582,13 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
   candPillNameActive: {
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontWeight: '800',
   },
   resultCard: {
     backgroundColor: '#0F172A',
     borderWidth: 1,
-    borderColor: '#06B6D450',
+    borderColor: '#8B5CF650',
     borderRadius: 14,
     padding: 14,
     gap: 12,
@@ -612,13 +612,13 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 4,
-    backgroundColor: '#082f4940',
+    backgroundColor: '#2E106540',
     paddingHorizontal: 8,
     paddingVertical: 4,
     borderRadius: 6,
   },
   viewPassText: {
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontSize: 11,
     fontWeight: '700',
   },
@@ -637,8 +637,8 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   compBoxActive: {
-    borderColor: '#06B6D4',
-    backgroundColor: '#082f4920',
+    borderColor: '#8B5CF6',
+    backgroundColor: '#2E106520',
   },
   compVal: {
     fontSize: 20,
@@ -706,7 +706,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     paddingVertical: 8,
     borderRadius: 8,
     gap: 6,
@@ -765,7 +765,7 @@ const styles = StyleSheet.create({
   stepperScoreVal: {
     fontSize: 14,
     fontWeight: '800',
-    color: '#38BDF8',
+    color: '#A78BFA',
   },
   stepperControls: {
     flexDirection: 'row',
@@ -793,9 +793,9 @@ const styles = StyleSheet.create({
   },
   weightsInfoCard: {
     flexDirection: 'row',
-    backgroundColor: '#082f4930',
+    backgroundColor: '#2E106530',
     borderWidth: 1,
-    borderColor: '#0284c740',
+    borderColor: '#7C3AED40',
     borderRadius: 10,
     padding: 10,
     gap: 8,

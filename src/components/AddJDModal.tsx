@@ -144,7 +144,7 @@ Bonus:
           {/* Header */}
           <View style={styles.header}>
             <View style={styles.headerTitleRow}>
-              <Ionicons name="briefcase" size={20} color="#38BDF8" />
+              <Ionicons name="briefcase" size={20} color="#A78BFA" />
               <Text style={styles.headerTitle}>Upload & Calibrate Job Requisition</Text>
             </View>
             <TouchableOpacity onPress={handleClose} style={styles.closeBtn}>
@@ -216,9 +216,9 @@ Bonus:
                     >
                       <View style={styles.cloudIconCircle}>
                         {isExtracting ? (
-                          <ActivityIndicator size="small" color="#38BDF8" />
+                          <ActivityIndicator size="small" color="#A78BFA" />
                         ) : (
-                          <Ionicons name="cloud-upload" size={32} color="#38BDF8" />
+                          <Ionicons name="cloud-upload" size={32} color="#A78BFA" />
                         )}
                       </View>
 
@@ -257,7 +257,7 @@ Bonus:
                     </View>
 
                     <TouchableOpacity onPress={handleUseSample} style={styles.fillSampleBtn}>
-                      <Ionicons name="sparkles" size={13} color="#38BDF8" />
+                      <Ionicons name="sparkles" size={13} color="#A78BFA" />
                       <Text style={styles.fillSampleBtnText}>Auto-Fill Lead Architect Sample</Text>
                     </TouchableOpacity>
                   </View>
@@ -458,7 +458,7 @@ const styles = StyleSheet.create({
     borderRadius: 8,
   },
   modeTabActive: {
-    backgroundColor: '#38BDF8',
+    backgroundColor: '#A78BFA',
   },
   modeTabText: {
     fontSize: 12,
@@ -490,9 +490,9 @@ const styles = StyleSheet.create({
     marginBottom: 14,
   },
   dropZone: {
-    backgroundColor: '#082f49',
+    backgroundColor: '#2E1065',
     borderWidth: 2,
-    borderColor: '#38BDF8',
+    borderColor: '#A78BFA',
     borderStyle: 'dashed',
     borderRadius: 16,
     padding: 20,
@@ -507,7 +507,7 @@ const styles = StyleSheet.create({
     width: 56,
     height: 56,
     borderRadius: 28,
-    backgroundColor: 'rgba(56, 189, 248, 0.15)',
+    backgroundColor: 'rgba(167, 139, 250, 0.15)',
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: 10,
@@ -528,7 +528,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 6,
-    backgroundColor: '#38BDF8',
+    backgroundColor: '#A78BFA',
     paddingHorizontal: 16,
     paddingVertical: 8,
     borderRadius: 10,
@@ -582,12 +582,12 @@ const styles = StyleSheet.create({
     gap: 6,
     backgroundColor: '#1E293B',
     borderWidth: 1,
-    borderColor: '#38BDF8',
+    borderColor: '#A78BFA',
     paddingVertical: 10,
     borderRadius: 10,
   },
   fillSampleBtnText: {
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontSize: 12,
     fontWeight: '700',
   },
@@ -642,7 +642,7 @@ const styles = StyleSheet.create({
     textAlignVertical: 'top',
   },
   parseBtn: {
-    backgroundColor: '#38BDF8',
+    backgroundColor: '#A78BFA',
     paddingVertical: 12,
     borderRadius: 12,
     flexDirection: 'row',
@@ -688,7 +688,7 @@ const styles = StyleSheet.create({
   },
   roleSummaryDept: {
     fontSize: 11,
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontWeight: '700',
   },
   roleSummaryDesc: {
@@ -725,9 +725,9 @@ const styles = StyleSheet.create({
     borderRadius: 6,
   },
   catReq: {
-    backgroundColor: '#082f49',
+    backgroundColor: '#2E1065',
     borderWidth: 1,
-    borderColor: '#0284C7',
+    borderColor: '#7C3AED',
   },
   catPref: {
     backgroundColor: '#2e1065',
@@ -739,7 +739,7 @@ const styles = StyleSheet.create({
     fontWeight: '800',
   },
   catTextReq: {
-    color: '#38BDF8',
+    color: '#A78BFA',
   },
   catTextPref: {
     color: '#C084FC',
@@ -788,7 +788,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     gap: 6,
-    backgroundColor: '#38BDF8',
+    backgroundColor: '#A78BFA',
     paddingVertical: 12,
     borderRadius: 12,
   },

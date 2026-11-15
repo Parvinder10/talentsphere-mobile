@@ -73,7 +73,7 @@ export const TalentLensScreen: React.FC<TalentLensScreenProps> = ({
             {onOpenAddCandidate && (
               <TouchableOpacity
                 style={{
-                  backgroundColor: '#06B6D4',
+                  backgroundColor: '#8B5CF6',
                   flexDirection: 'row',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -265,7 +265,7 @@ export const TalentLensScreen: React.FC<TalentLensScreenProps> = ({
             )}
 
             <View style={styles.strategyBox}>
-              <Ionicons name="compass-outline" size={14} color="#06B6D4" />
+              <Ionicons name="compass-outline" size={14} color="#8B5CF6" />
               <Text style={styles.strategyText}>
                 Strategy: {lensData.recruiter_strategy}
               </Text>
@@ -329,7 +329,7 @@ export const TalentLensScreen: React.FC<TalentLensScreenProps> = ({
                         styles.benchFill,
                         {
                           width: `${item.candidate_score}%`,
-                          backgroundColor: isOutperforming ? '#10B981' : isUnder ? '#F43F5E' : '#06B6D4',
+                          backgroundColor: isOutperforming ? '#10B981' : isUnder ? '#F43F5E' : '#8B5CF6',
                         },
                       ]}
                     />
@@ -580,13 +580,13 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 8,
-    backgroundColor: '#082f4930',
+    backgroundColor: '#2E106530',
     padding: 8,
     borderRadius: 8,
     marginTop: 2,
   },
   strategyText: {
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontSize: 10,
     fontWeight: '600',
     flex: 1,
@@ -676,7 +676,7 @@ const styles = StyleSheet.create({
   },
   ctaButton: {
     flexDirection: 'row',
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     paddingVertical: 14,
     borderRadius: 12,
     justifyContent: 'center',

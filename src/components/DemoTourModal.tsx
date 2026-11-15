@@ -48,7 +48,7 @@ export const DemoTourModal: React.FC<DemoTourModalProps> = ({
       content:
         'SkillProof explains the ranking mechanism: Docker was listed in Elena\'s skills section (31%), but no production deployment artifact or telemetry was detected in her work history. Standard ATS assumes this is fatal; TalentSphere flags this as an isolatable uncertainty.',
       icon: 'finger-print',
-      accentColor: '#06B6D4',
+      accentColor: '#8B5CF6',
       stats: [
         { label: 'Python Strength', val: '94% (Verified)', alert: false },
         { label: 'FastAPI Evidence', val: '95% (Artifact)', alert: false },
@@ -93,7 +93,7 @@ export const DemoTourModal: React.FC<DemoTourModalProps> = ({
       content:
         'Team Matching reveals Elena brings Kafka (88%) and Kubernetes (82%), filling the existing team\'s two biggest capability deficits. AI Interview Intelligence automatically produces targeted verification questions for Docker containerization while explicitly telling the interviewer to avoid wasting time testing Python and FastAPI.',
       icon: 'checkmark-circle',
-      accentColor: '#38BDF8',
+      accentColor: '#A78BFA',
       stats: [
         { label: 'Team Complement', val: '98% (High)', alert: false },
         { label: 'Deficits Filled', val: 'Kafka + K8s', alert: false },
@@ -288,7 +288,7 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     padding: 14,
     borderLeftWidth: 3,
-    borderLeftColor: '#06B6D4',
+    borderLeftColor: '#8B5CF6',
     marginBottom: 14,
   },
   narrativeText: {

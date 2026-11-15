@@ -72,7 +72,7 @@ export const RoleSelectorModal: React.FC<RoleSelectorModalProps> = ({
           {/* Header */}
           <View style={styles.modalHeader}>
             <View style={styles.modalHeaderLeft}>
-              <Ionicons name="briefcase" size={20} color="#06B6D4" />
+              <Ionicons name="briefcase" size={20} color="#8B5CF6" />
               <Text style={styles.modalTitle}>Select Job Specification</Text>
             </View>
             <TouchableOpacity onPress={onClose} style={styles.closeBtn}>
@@ -103,7 +103,7 @@ export const RoleSelectorModal: React.FC<RoleSelectorModalProps> = ({
                     </Text>
                     {isSelected && (
                       <View style={styles.activeCheck}>
-                        <Ionicons name="checkmark-circle" size={18} color="#06B6D4" />
+                        <Ionicons name="checkmark-circle" size={18} color="#8B5CF6" />
                       </View>
                     )}
                   </View>
@@ -250,8 +250,8 @@ const styles = StyleSheet.create({
     marginBottom: 10,
   },
   roleCardActive: {
-    borderColor: '#06B6D4',
-    backgroundColor: '#082f4940',
+    borderColor: '#8B5CF6',
+    backgroundColor: '#2E106540',
   },
   roleHeaderRow: {
     flexDirection: 'row',
@@ -266,7 +266,7 @@ const styles = StyleSheet.create({
     marginRight: 8,
   },
   roleCardTitleActive: {
-    color: '#38BDF8',
+    color: '#A78BFA',
   },
   activeCheck: {
     marginLeft: 6,
@@ -368,7 +368,7 @@ const styles = StyleSheet.create({
     fontSize: 12,
   },
   createBtn: {
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     paddingHorizontal: 14,
     paddingVertical: 8,
     borderRadius: 8,

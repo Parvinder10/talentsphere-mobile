@@ -86,7 +86,7 @@ export const WorkspaceModal: React.FC<WorkspaceModalProps> = ({
               activeOpacity={0.8}
             >
               <View style={styles.actionIconContainer}>
-                <Ionicons name="trash-outline" size={20} color="#06B6D4" />
+                <Ionicons name="trash-outline" size={20} color="#8B5CF6" />
               </View>
               <View style={styles.actionTextCol}>
                 <Text style={styles.actionTitle}>Clear Sample Data (Clean Slate)</Text>
@@ -151,7 +151,7 @@ export const WorkspaceModal: React.FC<WorkspaceModalProps> = ({
             <View style={styles.installBox}>
               <View style={styles.installTop}>
                 <View style={styles.installIconCircle}>
-                  <Ionicons name="phone-portrait-outline" size={22} color="#06B6D4" />
+                  <Ionicons name="phone-portrait-outline" size={22} color="#8B5CF6" />
                 </View>
                 <View style={styles.installTextCol}>
                   <Text style={styles.installTitle}>Install App Directly on Phone</Text>
@@ -294,7 +294,7 @@ const styles = StyleSheet.create({
     borderColor: '#334155',
   },
   actionCardSelected: {
-    borderColor: '#06B6D4',
+    borderColor: '#8B5CF6',
     backgroundColor: '#0c2238',
   },
   actionCardDanger: {
@@ -312,7 +312,7 @@ const styles = StyleSheet.create({
     width: 40,
     height: 40,
     borderRadius: 12,
-    backgroundColor: '#082f49',
+    backgroundColor: '#2E1065',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -331,7 +331,7 @@ const styles = StyleSheet.create({
     lineHeight: 16,
   },
   activeBadge: {
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     paddingHorizontal: 8,
     paddingVertical: 3,
     borderRadius: 6,
@@ -342,9 +342,9 @@ const styles = StyleSheet.create({
     color: '#080B11',
   },
   installBox: {
-    backgroundColor: 'rgba(6, 182, 212, 0.08)',
+    backgroundColor: 'rgba(139, 92, 246, 0.08)',
     borderWidth: 1,
-    borderColor: 'rgba(6, 182, 212, 0.25)',
+    borderColor: 'rgba(139, 92, 246, 0.25)',
     borderRadius: 16,
     padding: 16,
     marginBottom: 20,
@@ -359,7 +359,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: 'rgba(6, 182, 212, 0.15)',
+    backgroundColor: 'rgba(139, 92, 246, 0.15)',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -378,7 +378,7 @@ const styles = StyleSheet.create({
     lineHeight: 16,
   },
   installButton: {
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     borderRadius: 12,
     paddingVertical: 12,
     flexDirection: 'row',

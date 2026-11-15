@@ -1,7 +1,7 @@
 # TalentSphere AI (Mobile Candidate Intelligence Engine)
 
-[![Live Mobile App](https://img.shields.io/badge/Live_App-Open_TalentSphere_AI-10B981?style=for-the-badge&logo=expo&logoColor=white)](https://parvinder10.github.io/talentsphere-mobile/)
-[![GitHub Pages](https://img.shields.io/badge/Deployment-GitHub_Pages_24%2F7-10B981?style=for-the-badge&logo=github&logoColor=white)](https://parvinder10.github.io/talentsphere-mobile/)
+[![Live Mobile App](https://img.shields.io/badge/Live_App-Open_TalentSphere_AI-8B5CF6?style=for-the-badge&logo=expo&logoColor=white)](https://parvinder10.github.io/talentsphere-mobile/)
+[![GitHub Pages](https://img.shields.io/badge/Deployment-GitHub_Pages_24%2F7-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://parvinder10.github.io/talentsphere-mobile/)
 
 ### 🌐 Live Application Link:
 👉 **[https://parvinder10.github.io/talentsphere-mobile/](https://parvinder10.github.io/talentsphere-mobile/)**
@@ -72,7 +72,7 @@ Logs all recruiter weight adjustments, role calibrations, and candidate rank shi
 
 - **Framework**: React Native 0.76.7, React 18.3.1, Expo SDK 52
 - **Language**: TypeScript 5.3+ (Strict Mode)
-- **Styling**: Native StyleSheet with sleek cybernetic dark palette (`#080B11`, neon cyan `#06B6D4`, violet `#A855F7`, emerald `#10B981`)
+- **Styling**: Native StyleSheet with sleek cybernetic dark palette (`#080B11`, royal violet `#8B5CF6`, lavender `#A78BFA`, violet `#A855F7`, emerald `#10B981`)
 - **Icons**: `@expo/vector-icons` (Ionicons)
 - **Local Storage**: `@react-native-async-storage/async-storage` with in-memory fallback
 - **Data Engine**: 30 pre-seeded realistic candidates, 5 industry roles, benchmark averages, and optional FastAPI backend bridge (`http://localhost:8000/api`).

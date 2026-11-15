@@ -92,7 +92,7 @@ export const IntelligenceHubScreen: React.FC<IntelligenceHubScreenProps> = ({
           style={[styles.hubTab, hubTab === 'rescue' && styles.hubTabActive]}
           onPress={() => setHubTab('rescue')}
         >
-          <Ionicons name="medical" size={12} color={hubTab === 'rescue' ? '#38BDF8' : '#94A3B8'} />
+          <Ionicons name="medical" size={12} color={hubTab === 'rescue' ? '#A78BFA' : '#94A3B8'} />
           <Text style={[styles.hubTabText, hubTab === 'rescue' && styles.hubTabTextActive]}>Talent Rescue</Text>
         </TouchableOpacity>
 
@@ -100,7 +100,7 @@ export const IntelligenceHubScreen: React.FC<IntelligenceHubScreenProps> = ({
           style={[styles.hubTab, hubTab === 'team' && styles.hubTabActive]}
           onPress={() => setHubTab('team')}
         >
-          <Ionicons name="people" size={12} color={hubTab === 'team' ? '#38BDF8' : '#94A3B8'} />
+          <Ionicons name="people" size={12} color={hubTab === 'team' ? '#A78BFA' : '#94A3B8'} />
           <Text style={[styles.hubTabText, hubTab === 'team' && styles.hubTabTextActive]}>Team Match</Text>
         </TouchableOpacity>
 
@@ -108,7 +108,7 @@ export const IntelligenceHubScreen: React.FC<IntelligenceHubScreenProps> = ({
           style={[styles.hubTab, hubTab === 'matrix' && styles.hubTabActive]}
           onPress={() => setHubTab('matrix')}
         >
-          <Ionicons name="grid" size={12} color={hubTab === 'matrix' ? '#38BDF8' : '#94A3B8'} />
+          <Ionicons name="grid" size={12} color={hubTab === 'matrix' ? '#A78BFA' : '#94A3B8'} />
           <Text style={[styles.hubTabText, hubTab === 'matrix' && styles.hubTabTextActive]}>Evidence Matrix</Text>
         </TouchableOpacity>
 
@@ -116,7 +116,7 @@ export const IntelligenceHubScreen: React.FC<IntelligenceHubScreenProps> = ({
           style={[styles.hubTab, hubTab === 'pool' && styles.hubTabActive]}
           onPress={() => setHubTab('pool')}
         >
-          <Ionicons name="analytics" size={12} color={hubTab === 'pool' ? '#38BDF8' : '#94A3B8'} />
+          <Ionicons name="analytics" size={12} color={hubTab === 'pool' ? '#A78BFA' : '#94A3B8'} />
           <Text style={[styles.hubTabText, hubTab === 'pool' && styles.hubTabTextActive]}>Pool Scarcity</Text>
         </TouchableOpacity>
 
@@ -124,7 +124,7 @@ export const IntelligenceHubScreen: React.FC<IntelligenceHubScreenProps> = ({
           style={[styles.hubTab, hubTab === 'audit' && styles.hubTabActive]}
           onPress={() => setHubTab('audit')}
         >
-          <Ionicons name="shield" size={12} color={hubTab === 'audit' ? '#38BDF8' : '#94A3B8'} />
+          <Ionicons name="shield" size={12} color={hubTab === 'audit' ? '#A78BFA' : '#94A3B8'} />
           <Text style={[styles.hubTabText, hubTab === 'audit' && styles.hubTabTextActive]}>Audit Trail</Text>
         </TouchableOpacity>
       </ScrollView>
@@ -260,7 +260,7 @@ export const IntelligenceHubScreen: React.FC<IntelligenceHubScreenProps> = ({
           <View style={styles.tabPane}>
             <View style={styles.heroBox}>
               <View style={styles.heroTitleRow}>
-                <Ionicons name="grid" size={16} color="#06B6D4" />
+                <Ionicons name="grid" size={16} color="#8B5CF6" />
                 <Text style={styles.heroTitle}>Interactive Evidence Heatmap</Text>
               </View>
               <Text style={styles.heroSub}>
@@ -321,7 +321,7 @@ export const IntelligenceHubScreen: React.FC<IntelligenceHubScreenProps> = ({
           <View style={styles.tabPane}>
             <View style={styles.heroBox}>
               <View style={styles.heroTitleRow}>
-                <Ionicons name="pie-chart" size={16} color="#38BDF8" />
+                <Ionicons name="pie-chart" size={16} color="#A78BFA" />
                 <Text style={styles.heroTitle}>Applicant Pool Scarcity & JD Reality</Text>
               </View>
               <Text style={styles.heroSub}>
@@ -371,7 +371,7 @@ export const IntelligenceHubScreen: React.FC<IntelligenceHubScreenProps> = ({
           <View style={styles.tabPane}>
             <View style={styles.heroBox}>
               <View style={styles.heroTitleRow}>
-                <Ionicons name="shield-checkmark" size={16} color="#06B6D4" />
+                <Ionicons name="shield-checkmark" size={16} color="#8B5CF6" />
                 <Text style={styles.heroTitle}>Immutable Ranking Audit Trail</Text>
               </View>
               <Text style={styles.heroSub}>
@@ -442,7 +442,7 @@ const styles = StyleSheet.create({
     borderBottomColor: 'transparent',
   },
   hubTabActive: {
-    borderBottomColor: '#06B6D4',
+    borderBottomColor: '#8B5CF6',
   },
   hubTabText: {
     fontSize: 11,
@@ -450,7 +450,7 @@ const styles = StyleSheet.create({
     color: '#64748B',
   },
   hubTabTextActive: {
-    color: '#38BDF8',
+    color: '#A78BFA',
   },
   body: {
     flex: 1,
@@ -524,7 +524,7 @@ const styles = StyleSheet.create({
   rescueActionBtn: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     paddingHorizontal: 10,
     paddingVertical: 5,
     borderRadius: 6,
@@ -560,7 +560,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   crossRoleTitle: {
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontSize: 12,
     fontWeight: '800',
   },
@@ -684,8 +684,8 @@ const styles = StyleSheet.create({
   },
   cellHigh: { backgroundColor: '#064e3b50' },
   textHigh: { color: '#34D399' },
-  cellMed: { backgroundColor: '#082f4950' },
-  textMed: { color: '#38BDF8' },
+  cellMed: { backgroundColor: '#2E106550' },
+  textMed: { color: '#A78BFA' },
   cellLow: { backgroundColor: '#4c051950' },
   textLow: { color: '#FB7185' },
   scarcityList: {
@@ -730,7 +730,7 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
   },
   auditAction: {
-    color: '#06B6D4',
+    color: '#8B5CF6',
     fontSize: 11,
     fontWeight: '800',
   },
@@ -752,7 +752,7 @@ const styles = StyleSheet.create({
   cellModalCard: {
     backgroundColor: '#0F172A',
     borderWidth: 1,
-    borderColor: '#06B6D4',
+    borderColor: '#8B5CF6',
     borderRadius: 16,
     padding: 16,
     width: '100%',
@@ -769,7 +769,7 @@ const styles = StyleSheet.create({
     fontWeight: '800',
   },
   cellModalCand: {
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontSize: 12,
     fontWeight: '700',
   },
@@ -778,7 +778,7 @@ const styles = StyleSheet.create({
     padding: 10,
     borderRadius: 8,
     borderLeftWidth: 3,
-    borderLeftColor: '#06B6D4',
+    borderLeftColor: '#8B5CF6',
   },
   cellSnippetText: {
     color: '#E2E8F0',

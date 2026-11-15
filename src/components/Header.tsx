@@ -39,7 +39,7 @@ export const Header: React.FC<HeaderProps> = ({
       <View style={styles.topRow}>
         <View style={styles.brandContainer}>
           <View style={styles.logoBadge}>
-            <Ionicons name="globe-outline" size={16} color="#06B6D4" />
+            <Ionicons name="globe-outline" size={16} color="#8B5CF6" />
           </View>
           <View>
             <View style={styles.titleRow}>
@@ -76,14 +76,14 @@ export const Header: React.FC<HeaderProps> = ({
 
           {/* Quick Add JD Action */}
           <TouchableOpacity style={styles.addJdBtn} onPress={onOpenAddJD} activeOpacity={0.8}>
-            <Ionicons name="add" size={13} color="#38BDF8" />
+            <Ionicons name="add" size={13} color="#A78BFA" />
             <Text style={styles.addJdBtnText}>+ JD</Text>
           </TouchableOpacity>
 
           {/* Quick Workspace Switcher / Clear Sample Data */}
           {onOpenWorkspace && (
             <TouchableOpacity style={styles.workspaceBtn} onPress={onOpenWorkspace} activeOpacity={0.8}>
-              <Ionicons name="layers-outline" size={14} color="#06B6D4" />
+              <Ionicons name="layers-outline" size={14} color="#8B5CF6" />
             </TouchableOpacity>
           )}
 
@@ -91,7 +91,7 @@ export const Header: React.FC<HeaderProps> = ({
           <TouchableOpacity style={styles.profileButton} onPress={onOpenUserProfile} activeOpacity={0.8}>
             <View style={styles.avatar}>
               <Text style={styles.avatarText}>
-                {currentUser?.name ? currentUser.name.charAt(0).toUpperCase() : 'V'}
+                {currentUser?.name ? currentUser.name.charAt(0).toUpperCase() : 'P'}
               </Text>
             </View>
           </TouchableOpacity>
@@ -108,7 +108,7 @@ export const Header: React.FC<HeaderProps> = ({
           <Ionicons
             name={currentRole ? 'briefcase' : 'alert-circle'}
             size={14}
-            color={currentRole ? '#06B6D4' : '#F59E0B'}
+            color={currentRole ? '#8B5CF6' : '#F59E0B'}
           />
           <Text style={styles.roleTitle} numberOfLines={1}>
             {roleTitle}
@@ -149,9 +149,9 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 8,
-    backgroundColor: '#082f49',
+    backgroundColor: '#2E1065',
     borderWidth: 1,
-    borderColor: '#06B6D4',
+    borderColor: '#8B5CF6',
     justifyContent: 'center',
     alignItems: 'center',
     marginRight: 8,
@@ -169,7 +169,7 @@ const styles = StyleSheet.create({
   titleAI: {
     fontSize: 16,
     fontWeight: '900',
-    color: '#06B6D4',
+    color: '#8B5CF6',
     marginLeft: 2,
   },
   subBrand: {
@@ -219,7 +219,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 4,
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     paddingHorizontal: 9,
     paddingVertical: 6,
     borderRadius: 8,
@@ -235,7 +235,7 @@ const styles = StyleSheet.create({
     gap: 2,
     backgroundColor: '#1E293B',
     borderWidth: 1,
-    borderColor: '#38BDF8',
+    borderColor: '#A78BFA',
     paddingHorizontal: 8,
     paddingVertical: 5,
     borderRadius: 8,
@@ -243,7 +243,7 @@ const styles = StyleSheet.create({
   addJdBtnText: {
     fontSize: 11,
     fontWeight: '700',
-    color: '#38BDF8',
+    color: '#A78BFA',
   },
   workspaceBtn: {
     width: 28,
@@ -312,6 +312,6 @@ const styles = StyleSheet.create({
   countText: {
     fontSize: 10,
     fontWeight: '700',
-    color: '#38BDF8',
+    color: '#A78BFA',
   },
 });

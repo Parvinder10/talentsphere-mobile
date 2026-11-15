@@ -289,7 +289,7 @@ export default function App() {
         <View style={styles.mainContent}>
           {loading ? (
             <View style={styles.loadingContainer}>
-              <ActivityIndicator size="large" color="#06B6D4" />
+              <ActivityIndicator size="large" color="#8B5CF6" />
               <Text style={styles.loadingText}>Calibrating Multi-Source Intelligence...</Text>
             </View>
           ) : (
@@ -370,7 +370,7 @@ export default function App() {
             <Ionicons
               name={activeTab === 'dashboard' ? 'grid' : 'grid-outline'}
               size={20}
-              color={activeTab === 'dashboard' ? '#06B6D4' : '#64748B'}
+              color={activeTab === 'dashboard' ? '#8B5CF6' : '#64748B'}
             />
             <Text style={[styles.bottomTabText, activeTab === 'dashboard' && styles.bottomTabTextActive]}>
               Dashboard
@@ -385,7 +385,7 @@ export default function App() {
             <Ionicons
               name={activeTab === 'ranking' ? 'trophy' : 'trophy-outline'}
               size={20}
-              color={activeTab === 'ranking' ? '#06B6D4' : '#64748B'}
+              color={activeTab === 'ranking' ? '#8B5CF6' : '#64748B'}
             />
             <Text style={[styles.bottomTabText, activeTab === 'ranking' && styles.bottomTabTextActive]}>
               Rankings
@@ -400,12 +400,12 @@ export default function App() {
             <Ionicons
               name={activeTab === 'talent_lens' ? 'sparkles' : 'sparkles-outline'}
               size={20}
-              color={activeTab === 'talent_lens' ? '#A855F7' : '#64748B'}
+              color={activeTab === 'talent_lens' ? '#EC4899' : '#64748B'}
             />
             <Text
               style={[
                 styles.bottomTabText,
-                activeTab === 'talent_lens' && { color: '#C084FC', fontWeight: '800' },
+                activeTab === 'talent_lens' && { color: '#F472B6', fontWeight: '800' },
               ]}
             >
               Talent Lens
@@ -420,7 +420,7 @@ export default function App() {
             <Ionicons
               name={activeTab === 'what_if' ? 'flask' : 'flask-outline'}
               size={20}
-              color={activeTab === 'what_if' ? '#06B6D4' : '#64748B'}
+              color={activeTab === 'what_if' ? '#8B5CF6' : '#64748B'}
             />
             <Text style={[styles.bottomTabText, activeTab === 'what_if' && styles.bottomTabTextActive]}>
               What-If Lab
@@ -435,7 +435,7 @@ export default function App() {
             <Ionicons
               name={activeTab === 'hub' ? 'layers' : 'layers-outline'}
               size={20}
-              color={activeTab === 'hub' ? '#06B6D4' : '#64748B'}
+              color={activeTab === 'hub' ? '#8B5CF6' : '#64748B'}
             />
             <Text style={[styles.bottomTabText, activeTab === 'hub' && styles.bottomTabTextActive]}>
               Intel Hub
@@ -546,7 +546,7 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
   bottomTabTextActive: {
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontWeight: '800',
   },
 });

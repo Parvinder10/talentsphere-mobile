@@ -16,7 +16,7 @@ export const MetricCard: React.FC<MetricCardProps> = ({
   value,
   subtext,
   iconName,
-  color = '#06B6D4',
+  color = '#8B5CF6',
   badge,
 }) => {
   return (

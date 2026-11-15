@@ -149,7 +149,7 @@ Explored Kubernetes cluster orchestration and deployed custom stateful services.
           {/* Header */}
           <View style={styles.header}>
             <View style={styles.headerTitleRow}>
-              <Ionicons name="document-attach" size={20} color="#06B6D4" />
+              <Ionicons name="document-attach" size={20} color="#8B5CF6" />
               <Text style={styles.headerTitle}>Upload & Ingest Real Resume</Text>
             </View>
             <TouchableOpacity onPress={handleClose} style={styles.closeBtn}>
@@ -221,9 +221,9 @@ Explored Kubernetes cluster orchestration and deployed custom stateful services.
                     >
                       <View style={styles.cloudIconCircle}>
                         {isExtracting ? (
-                          <ActivityIndicator size="small" color="#06B6D4" />
+                          <ActivityIndicator size="small" color="#8B5CF6" />
                         ) : (
-                          <Ionicons name="cloud-upload" size={32} color="#06B6D4" />
+                          <Ionicons name="cloud-upload" size={32} color="#8B5CF6" />
                         )}
                       </View>
 
@@ -376,7 +376,7 @@ Explored Kubernetes cluster orchestration and deployed custom stateful services.
                       sk.classification === 'COMPANY_VALIDATED'
                         ? '#10B981'
                         : sk.classification === 'CONTEXTUALLY_SUPPORTED'
-                        ? '#06B6D4'
+                        ? '#8B5CF6'
                         : '#F59E0B';
 
                     return (
@@ -495,7 +495,7 @@ const styles = StyleSheet.create({
     borderRadius: 8,
   },
   modeTabActive: {
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
   },
   modeTabText: {
     fontSize: 12,
@@ -529,7 +529,7 @@ const styles = StyleSheet.create({
   dropZone: {
     backgroundColor: '#0c2238',
     borderWidth: 2,
-    borderColor: '#06B6D4',
+    borderColor: '#8B5CF6',
     borderStyle: 'dashed',
     borderRadius: 16,
     padding: 20,
@@ -538,13 +538,13 @@ const styles = StyleSheet.create({
     marginBottom: 12,
   },
   dropZoneActive: {
-    backgroundColor: '#082f49',
+    backgroundColor: '#2E1065',
   },
   cloudIconCircle: {
     width: 56,
     height: 56,
     borderRadius: 28,
-    backgroundColor: 'rgba(6, 182, 212, 0.15)',
+    backgroundColor: 'rgba(139, 92, 246, 0.15)',
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: 10,
@@ -565,7 +565,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 6,
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     paddingHorizontal: 16,
     paddingVertical: 8,
     borderRadius: 10,
@@ -683,7 +683,7 @@ const styles = StyleSheet.create({
     textAlignVertical: 'top',
   },
   analyzeBtn: {
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     paddingVertical: 12,
     borderRadius: 12,
     flexDirection: 'row',
@@ -728,7 +728,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -747,7 +747,7 @@ const styles = StyleSheet.create({
   },
   profileTitle: {
     fontSize: 12,
-    color: '#38BDF8',
+    color: '#A78BFA',
     marginTop: 1,
   },
   profileCompany: {
@@ -757,18 +757,18 @@ const styles = StyleSheet.create({
   },
   overallEvidenceBox: {
     alignItems: 'center',
-    backgroundColor: '#082f49',
+    backgroundColor: '#2E1065',
     paddingHorizontal: 10,
     paddingVertical: 6,
     borderRadius: 8,
   },
   overallEvidenceVal: {
-    color: '#06B6D4',
+    color: '#8B5CF6',
     fontSize: 16,
     fontWeight: '800',
   },
   overallEvidenceLabel: {
-    color: '#38BDF8',
+    color: '#A78BFA',
     fontSize: 9,
     fontWeight: '700',
   },
@@ -849,7 +849,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     gap: 6,
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     paddingVertical: 12,
     borderRadius: 12,
   },

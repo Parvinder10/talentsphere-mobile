@@ -31,7 +31,7 @@ export const ConfirmModal: React.FC<ConfirmModalProps> = ({
             <Ionicons
               name={isDestructive ? 'trash-outline' : 'help-circle-outline'}
               size={24}
-              color={isDestructive ? '#F43F5E' : '#38BDF8'}
+              color={isDestructive ? '#F43F5E' : '#A78BFA'}
             />
           </View>
 
@@ -132,7 +132,7 @@ const styles = StyleSheet.create({
     flex: 1,
     paddingVertical: 12,
     borderRadius: 12,
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     alignItems: 'center',
     justifyContent: 'center',
   },

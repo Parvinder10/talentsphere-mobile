@@ -70,7 +70,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({ onLogin }) => {
       {/* Brand Header */}
       <View style={styles.brandBox}>
         <View style={styles.logoBadge}>
-          <Ionicons name="globe-outline" size={32} color="#06B6D4" />
+          <Ionicons name="globe-outline" size={32} color="#8B5CF6" />
         </View>
         <View style={styles.titleRow}>
           <Text style={styles.titleText}>TalentSphere</Text>
@@ -107,7 +107,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({ onLogin }) => {
                 <Text style={styles.personaRole}>{persona.role}</Text>
                 <Text style={styles.personaOrg}>{persona.organization}</Text>
               </View>
-              <Ionicons name="chevron-forward" size={16} color="#06B6D4" />
+              <Ionicons name="chevron-forward" size={16} color="#8B5CF6" />
             </TouchableOpacity>
           ))}
         </View>
@@ -164,9 +164,9 @@ const styles = StyleSheet.create({
     width: 64,
     height: 64,
     borderRadius: 16,
-    backgroundColor: '#082f49',
+    backgroundColor: '#2E1065',
     borderWidth: 1.5,
-    borderColor: '#06B6D4',
+    borderColor: '#8B5CF6',
     justifyContent: 'center',
     alignItems: 'center',
     marginBottom: 6,
@@ -184,7 +184,7 @@ const styles = StyleSheet.create({
   titleAiText: {
     fontSize: 26,
     fontWeight: '800',
-    color: '#06B6D4',
+    color: '#8B5CF6',
     marginLeft: 4,
   },
   subtitleText: {
@@ -201,7 +201,7 @@ const styles = StyleSheet.create({
     borderRadius: 14,
     padding: 14,
     borderLeftWidth: 3,
-    borderLeftColor: '#06B6D4',
+    borderLeftColor: '#8B5CF6',
   },
   quoteText: {
     color: '#CBD5E1',
@@ -245,7 +245,7 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 18,
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -264,7 +264,7 @@ const styles = StyleSheet.create({
   },
   personaRole: {
     fontSize: 11,
-    color: '#38BDF8',
+    color: '#A78BFA',
   },
   personaOrg: {
     fontSize: 10,
@@ -298,7 +298,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: '#06B6D4',
+    backgroundColor: '#8B5CF6',
     paddingVertical: 12,
     borderRadius: 10,
     gap: 8,
